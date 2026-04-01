@@ -184,7 +184,7 @@ After each simulation run, a color-coded Gantt chart is rendered using Matplotli
 ## File Structure
 
 ```
-cpu-scheduling-simulator/
+OS-CPU-Scheduling-Team7/
 |
 ├── screenshots/
     ├── FCFS_GanttChart.png
